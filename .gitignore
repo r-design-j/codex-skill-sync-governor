@@ -1,0 +1,10 @@
+.DS_Store
+.skill-sync-governor/
+__pycache__/
+*.pyc
+*.log
+*.tmp
+.pytest_cache/
+.agent/
+.codex-work/
+node_modules/

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Skill Sync Governor"
+  short_description: "Keep Codex skills in sync safely"
+  default_prompt: "Use $skill-sync-governor to review my local skill changes and prepare a safe GitHub sync plan."
